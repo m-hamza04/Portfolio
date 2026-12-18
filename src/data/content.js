@@ -78,6 +78,21 @@ export const projects = [
         github: "https://github.com/m-hamza04/Chatify.git",
     },
     {
+        name: "PSX Compass",
+        tag: "Machine Learning / Data Science",
+        description:
+            "A stock direction and price-range analysis tool for 20 Pakistan Stock Exchange (PSX) stocks. It shows the probability of UP/DOWN and an 80% price range for the next 1, 5 and 10 trading days. It is an analysis tool, not financial advice.",
+        highlights: [
+            "Self-collected dataset of about 49,000 rows and 25 columns from PSX data, with 9 engineered model inputs (returns, RSI, volatility, SMA ratio, market return)",
+            "4 classifiers (Logistic Regression, Random Forest, XGBoost, SVM) compared against baselines, using sklearn Pipelines, GridSearchCV with 5-fold time-series CV and calibrated probabilities",
+            "Leakage-safe time-based split with a gap, an 80% price range from quantile Gradient Boosting vs a volatility baseline, and an honest evaluation (log loss, ROC-AUC, accuracy)",
+            "Live prediction with saved-result fallback, a history page comparing past predictions with real outcomes, and a Streamlit app plus a Flask /predict API",
+        ],
+        stack: ["Python", "scikit-learn", "XGBoost", "Pandas", "NumPy", "Streamlit", "Flask", "Joblib", "Hugging Face"],
+        stat: { label: "Type", value: "ML / Data Science" },
+        github: "https://github.com/m-hamza04/PSX-Compass.git",
+    },
+    {
         name: "PSX IntelliTrade",
         tag: "Nodejs",
         description:
