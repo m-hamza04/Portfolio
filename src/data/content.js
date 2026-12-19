@@ -93,6 +93,21 @@ export const projects = [
         github: "https://github.com/m-hamza04/PSX-Compass.git",
     },
     {
+        name: "DebrisSweep",
+        tag: "Algorithms / DAA CEP",
+        description:
+            "A space-debris removal planner built for the DAA CEP. It finds the cheapest corridor network from Mission Control to the debris objects, then loads removal jobs onto fuel-limited craft to remove the most collision risk. It includes a Streamlit GUI and a command-line interface.",
+        highlights: [
+            "Greedy network planning with Kruskal and a disjoint-set union. It returns a spanning forest when the network is split and lists the unreachable objects",
+            "Multiple-knapsack DP that loads jobs onto fuel-limited craft to maximise removed risk, using only jobs on reachable objects",
+            "Greedy loader for fleets too big for the DP (risk per fuel, best fit, single-job rescue). It guarantees at least ½ of the optimum for one craft and reports a proven upper bound on every run",
+            "Step-by-step Kruskal animation, what-if editing, CSV export and a benchmark page in the GUI, backed by pytest and Hypothesis tests",
+        ],
+        stack: ["Python", "Streamlit", "Pytest", "Hypothesis", "Matplotlib", "Pandas"],
+        stat: { label: "Type", value: "Algorithms" },
+        github: "https://github.com/m-hamza04/Debris_sweep.git",
+    },
+    {
         name: "PSX IntelliTrade",
         tag: "Nodejs",
         description:
