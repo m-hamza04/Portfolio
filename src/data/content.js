@@ -178,20 +178,6 @@ export const projects = [
         stat: { label: "Auth", value: "JWT" },
         github: "https://github.com/m-hamza04/E-commerce.git",
     },
-    {
-        name: "FormOpsNode",
-        tag: "Backend",
-        description:
-            "A modular form and record management backend built with Node.js, structured around a clean MVC pattern for scalability and maintainability.",
-        highlights: [
-            "Full CRUD flow between frontend and backend",
-            "Custom multi-parameter filtering and query engine",
-            "Routes / Models / Config separation for a maintainable codebase",
-        ],
-        stack: ["Node.js", "Express", "MVC"],
-        stat: { label: "Pattern", value: "MVC" },
-        github: "https://github.com/m-hamza04/FormOpsNode.git",
-    },
 
 ];
 export const experience = [
